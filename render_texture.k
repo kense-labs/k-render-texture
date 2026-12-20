@@ -1,7 +1,7 @@
 namespace render_texture;
 
 import std;
-import .internal.core;
+import .internal.render_texture_core;
 
 struct TextureUploadSpec {
     width:         i64  = 64,
@@ -33,7 +33,7 @@ fn upload_texture(req: TextureUploadSpec&) -> UploadResult {
     if req.width <= 0 || req.height <= 0 || req.width > 8192 || req.height > 8192 || (req.bpp != 1 && req.bpp != 2 && req.bpp != 4 && req.bpp != 16) {
         return UploadResult { ok: false, rc: 2, .. };
     }
-    let pitch = core::aligned_pitch(req.width, req.bpp);
+    let pitch = render_texture_core::aligned_pitch(req.width, req.bpp);
     let needed = pitch * req.height;
     if needed > req.staging_bytes {
         return UploadResult { ok: false, rc: 3, .. };

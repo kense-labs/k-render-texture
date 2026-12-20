@@ -1,4 +1,4 @@
-namespace core;
+namespace render_texture_core;
 
 import std;
 
