@@ -1,6 +1,6 @@
 package {
     name = "render_texture"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1470 K 纹理上传与采样 (图形与媒体 / 渲染与后端)"
