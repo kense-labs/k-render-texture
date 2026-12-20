@@ -1,6 +1,6 @@
 # k-render-texture
 
-K1470 · 纹理上传与采样 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1470 · 纹理上传与采样 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K GPU 纹理上传步长对齐与暂存缓冲校验器，按 256 字节行对齐计算上传字节数并在设备丢失或暂存不足时拒绝。
 
@@ -11,7 +11,7 @@ K1470 · 纹理上传与采样 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import render_texture;`：
 
 ```sh
-k add kense-labs/k-render-texture --version "^0.1.0"
+k add kense-labs/k-render-texture --version "^0.1.1"
 k lock
 k audit
 ```
