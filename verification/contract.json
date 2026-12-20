@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K GPU 纹理上传步长对齐与暂存缓冲校验器，按 256 字节行对齐计算上传字节数并在设备丢失或暂存不足时拒绝。",
+  "domain": "纹理尺寸、每像素字节、暂存容量与设备失效标志共 24 组纹理上传验证。",
+  "mutant": [
+    "    if needed > req.staging_bytes {",
+    "    if needed > req.staging_bytes + 512 {"
+  ]
+}
