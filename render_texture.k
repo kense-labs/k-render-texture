@@ -18,7 +18,7 @@ struct UploadResult {
     total_bytes: i64  = 0,
 }
 
-fn texture_diagnostic(rc: i64) -> const u8[:] {
+inline fn texture_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "device_lost"; }
     if rc == 2 { return "invalid_texture_dimensions"; }
@@ -26,7 +26,7 @@ fn texture_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn upload_texture(req: TextureUploadSpec&) -> UploadResult {
+inline fn upload_texture(req: TextureUploadSpec&) -> UploadResult {
     if req.device_lost {
         return UploadResult { ok: false, rc: 1, .. };
     }
